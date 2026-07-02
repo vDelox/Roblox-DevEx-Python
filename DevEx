@@ -1,0 +1,6 @@
+Kazandigimiz_Robux = 0
+Dolar_Karsiligi = Kazandigimiz_Robux / 100000 * 350
+if Kazandigimiz_Robux < 100000:
+    print("You cant Dev-Ex. You need "+ str(100000 - Kazandigimiz_Robux) + " more Robux to Dev-Ex.")
+elif Kazandigimiz_Robux >= 100000:
+    print("You can Dev-Ex and your dollar equivalent is: " + str(Dolar_Karsiligi) + " $")
